@@ -1,0 +1,38 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  background: #eec14f;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-left {
+  max-width: 500px;
+}
+
+.hero-left h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.order-btn {
+  padding: 10px 20px;
+  border: 1px solid #333;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hero-right img {
+  width: 600px;
+  height: auto;
+}

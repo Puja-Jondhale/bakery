@@ -1,0 +1,52 @@
+/* Full Section */
+.menu-section {
+  background-color: #7a1f12; /* dark reddish brown */
+  padding: 60px 80px;
+  text-align: center;
+}
+
+/* Title */
+.menu-title {
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* Underline */
+.underline {
+  width: 80px;
+  height: 3px;
+  background-color: white;
+  margin: 0 auto 40px auto;
+}
+
+/* Card Container */
+.menu-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* Each Card */
+.menu-card {
+  width: 320px;
+  text-align: center;
+}
+
+/* Image */
+.menu-card img {
+  width: 350px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Text */
+.menu-card p {
+  color: white;
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 500;
+}

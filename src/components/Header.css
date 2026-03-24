@@ -1,0 +1,51 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 15px 30px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Logo small */
+.logo img.logo-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* NAVBAR FIX */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 25px; /* spacing between links */
+}
+
+.nav a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: rgb(48, 5, 5);
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Right section */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Buy button large */
+.buy-btn {
+  background-color: rgb(48, 5, 5);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
