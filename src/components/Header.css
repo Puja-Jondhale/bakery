@@ -1,51 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 .header {
+  width: 100%;
+  padding: 15px 50px;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  background-color: white;
-  padding: 15px 30px;
-  font-family: 'Times New Roman', Times, serif;
+  justify-content: space-between;
+  background: #6b1e1e;
+  color: #fff;
+  position: relative;
 }
 
-/* Logo small */
-.logo img.logo-img {
-  width: 80px;
-  height: 80px;
-  object-fit: contain;
+.logo-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
-/* NAVBAR FIX */
 .nav {
   display: flex;
-  align-items: center;
-  gap: 25px; /* spacing between links */
+  gap: 25px;
 }
 
 .nav a {
+  color: #fff;
   text-decoration: none;
-  font-size: 16px;
   font-weight: 500;
-  color: rgb(48, 5, 5);
 }
 
-.nav a:hover {
-  text-decoration: underline;
-}
-
-/* Right section */
 .right {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 15px;
 }
 
-/* Buy button large */
 .buy-btn {
-  background-color: rgb(48, 5, 5);
-  color: white;
+  padding: 8px 16px;
+  background: #eec14f;
   border: none;
-  padding: 12px 25px;
   border-radius: 5px;
   cursor: pointer;
-  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Hamburger menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  display: block;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .nav {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    height: 100%;
+    width: 250px;
+    background: #6b1e1e;
+    flex-direction: column;
+    padding-top: 80px;
+    gap: 20px;
+    transition: 0.3s;
+    z-index: 999;
+  }
+
+  .nav.open {
+    left: 0;
+  }
+
+  .nav a {
+    font-size: 20px;
+    padding-left: 20px;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .right {
+    display: none; /* hide desktop right section on mobile */
+  }
 }

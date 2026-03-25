@@ -1,3 +1,4 @@
+/* Footer - Desktop */
 .footer {
   display: flex;
   justify-content: space-between;
@@ -7,9 +8,36 @@
   color: #fff;
   font-size: 13px;
   font-family: "Poppins", sans-serif;
+  flex-wrap: wrap; /* allow wrapping on small screens */
+}
+
+/* Right side links */
+.footer-right {
+  display: flex;
+  flex-wrap: wrap; /* wrap items if screen is small */
+  gap: 5px; /* spacing between items */
+  margin-top: 0;
 }
 
 .footer-right span {
-  margin-left: 10px;
+  margin-left: 0; /* reset margin, use gap instead */
   cursor: pointer;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column; /* stack left & right vertically */
+    align-items: center;
+    text-align: center;
+    padding: 20px 15px;
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  .footer-right {
+    justify-content: center;
+    gap: 8px; /* spacing between items */
+    margin-top: 10px;
+  }
 }

@@ -1,15 +1,28 @@
+/* RESET */
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
 }
 
 /* FULL PAGE BACKGROUND */
 .contact-container {
-  background: #f3e5d3; /* beige like screenshot */
+  background: #f3e5d3; /* beige background */
   min-height: 100vh;
   display: flex;
+  flex-direction: column; /* stack headline and box */
   align-items: center;
   justify-content: center;
+  padding: 40px 20px;
+}
+
+/* HEADLINE */
+.contact-headline {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #6b1e1e; /* dark maroon */
 }
 
 /* MAIN BOX */
@@ -70,4 +83,30 @@ body {
 
 .contact-right button:hover {
   background: #4a1212;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .contact-box {
+    flex-direction: column; /* stack left and right vertically */
+    text-align: center;
+  }
+
+  .contact-left,
+  .contact-right {
+    width: 100%;
+  }
+
+  .contact-left {
+    margin-bottom: 30px; /* spacing between info & form */
+  }
+
+  .contact-headline {
+    font-size: 36px; /* smaller headline on mobile */
+    margin-bottom: 30px;
+  }
+
+  .contact-right button {
+    width: 100%; /* full width button on mobile */
+  }
 }

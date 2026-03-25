@@ -4,8 +4,11 @@ import "./ContactUs.css";
 const ContactUs = () => {
   return (
     <div className="contact-container">
-      <div className="contact-box">
+      {/* HEADLINE */}
+      <h2 className="contact-headline">CONTACT US</h2>
 
+      {/* MAIN BOX */}
+      <div className="contact-box">
         {/* LEFT SIDE */}
         <div className="contact-left">
           <p>📍 Thane, Maharashtra, 543222</p>
@@ -20,10 +23,8 @@ const ContactUs = () => {
           <input type="text" placeholder="Your Full Name" />
           <input type="email" placeholder="Your Email" />
           <textarea placeholder="Your Message"></textarea>
-
           <button>Submit</button>
         </div>
-
       </div>
     </div>
   );

@@ -1,20 +1,25 @@
-/* Full Section */
-.menu-section {
-  background-color: #7a1f12; /* dark reddish brown */
-  padding: 60px 80px;
-  text-align: center;
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* Title */
+/* Section */
+.menu-section {
+  background-color: #7a1f12;
+  padding: 60px 0;
+  text-align: center;
+  overflow: hidden;
+}
+
 .menu-title {
   color: white;
   font-size: 28px;
   font-weight: 700;
-  letter-spacing: 1px;
   margin-bottom: 10px;
 }
 
-/* Underline */
 .underline {
   width: 80px;
   height: 3px;
@@ -22,31 +27,60 @@
   margin: 0 auto 40px auto;
 }
 
-/* Card Container */
-.menu-container {
+/* Slider container */
+.slider {
+  width: 100%;
+  overflow: hidden;
+  padding: 0 5px;
+}
+
+/* Track */
+.slide-track {
   display: flex;
-  justify-content: center;
-  gap: 40px;
+  gap: 10px;
+
+  /* ⚡ Extra fast smooth scroll */
+  animation: scroll 5s linear infinite; /* 10s → 5s for ultra-fast */
 }
 
-/* Each Card */
-.menu-card {
-  width: 320px;
-  text-align: center;
-}
-
-/* Image */
-.menu-card img {
-  width: 350px;
-  height: 280px;
+/* Images */
+.slide-track img {
+  width: 25%;
+  height: 220px;
   object-fit: cover;
-  border-radius: 10px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
 }
 
-/* Text */
-.menu-card p {
-  color: white;
-  margin-top: 12px;
-  font-size: 16px;
-  font-weight: 500;
+/* Scroll animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-33.33%);
+  }
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .slide-track img {
+    width: 33.33%;
+    height: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .slide-track img {
+    width: 50%;
+    height: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slide-track img {
+    width: 80%;
+    height: 150px;
+  }
 }
