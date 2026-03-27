@@ -1,7 +1,14 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import "./Hero.css";
 
 function Hero() {
+  const navigate = useNavigate(); // hook to navigate programmatically
+
+  const handleOrderNow = () => {
+    navigate("/easter-specials"); // go to Easter Specials page
+  };
+
   return (
     <section
       className="hero"
@@ -14,7 +21,12 @@ function Hero() {
           and sweetness! We specialize in crafting cakes that make your
           celebrations extra special.
         </p>
-        <button className="order-btn animate-up delay-2">Order Now</button>
+        <button
+          className="order-btn animate-up delay-2"
+          onClick={handleOrderNow} // navigate on click
+        >
+          Order Now
+        </button>
       </div>
     </section>
   );
