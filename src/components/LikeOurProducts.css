@@ -1,0 +1,44 @@
+.cta-section {
+  background-color: #eef3f1;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.cta-container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.cta-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 500;
+  color: #b08b4f;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+
+.cta-text {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  color: #6d6d6d;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.cta-btn {
+  background-color: #f4a58a;
+  color: #fff;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #e89174;
+}

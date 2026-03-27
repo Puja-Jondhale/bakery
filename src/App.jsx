@@ -6,6 +6,8 @@ import Footer from "./components/Footer";
 import About from "./components/About";
 import Menu from "./components/Menu";
 import ThemeCake from "./components/ThemeCake";
+import LikeOurProducts from "./components/LikeOurProducts";
+import BestSellers from "./components/BestSeller";
 import ContactUs from "./components/ContactUs";
 
 function App() {
@@ -16,6 +18,8 @@ function App() {
       <About />
       <Menu />
       <ThemeCake />
+      <LikeOurProducts/>
+      <BestSellers/>
       <ContactUs />
       <Footer />
     </Router>

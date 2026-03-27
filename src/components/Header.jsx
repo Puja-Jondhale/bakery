@@ -5,37 +5,39 @@ import "./Header.css";
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const toggleMenu = () => {
-    setMenuOpen(!menuOpen);
-  };
+  const toggleMenu = () => setMenuOpen(!menuOpen);
 
   return (
     <header className="header">
       {/* Logo */}
       <div className="logo">
-        <img src="/cake.jpg" alt="Cake Logo" className="logo-img" />
+        <img src="/cake.jpg" alt="Cake Logo" />
+        <h2>theobroma</h2>
       </div>
 
-      {/* Hamburger for mobile */}
-      <div className="hamburger" onClick={toggleMenu}>
+      {/* Hamburger */}
+      <div
+        className={`hamburger ${menuOpen ? "active" : ""}`}
+        onClick={toggleMenu}
+      >
         <span></span>
         <span></span>
         <span></span>
       </div>
 
-      {/* Navigation */}
+      {/* Nav */}
       <nav className={`nav ${menuOpen ? "open" : ""}`}>
         <Link to="/" onClick={toggleMenu}>Home</Link>
         <Link to="/about" onClick={toggleMenu}>About</Link>
-        <Link to="/Menu" onClick={toggleMenu}>Menu</Link>
-        <Link to="/ThemeCake" onClick={toggleMenu}>Theme Cake</Link>
-        <Link to="/ContactUs" onClick={toggleMenu}>Contact Us</Link>
+        <Link to="/menu" onClick={toggleMenu}>Products</Link>
+        <Link to="/theme" onClick={toggleMenu}>Cakes</Link>
+        <Link to="/contact" onClick={toggleMenu}>Contact</Link>
       </nav>
 
-      {/* Right section for desktop */}
+      {/* Right desktop section */}
       <div className="right">
         <span className="phone">+91 8830580747</span>
-        <button className="buy-btn">Buy Now</button>
+        <button className="buy-btn">ORDER ONLINE</button>
       </div>
     </header>
   );

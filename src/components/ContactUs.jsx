@@ -1,32 +1,38 @@
-import React from "react";
 import "./ContactUs.css";
 
 const ContactUs = () => {
   return (
-    <div className="contact-container">
-      {/* HEADLINE */}
-      <h2 className="contact-headline">CONTACT US</h2>
+    <section className="contact-section">
 
-      {/* MAIN BOX */}
-      <div className="contact-box">
-        {/* LEFT SIDE */}
-        <div className="contact-left">
-          <p>📍 Thane, Maharashtra, 543222</p>
+      <h2 className="contact-title">Contact Us</h2>
+      <p className="contact-subtitle">
+        We'd love to hear from you. Reach out for orders, queries or feedback.
+      </p>
+
+      <div className="contact-card">
+
+        {/* LEFT */}
+        <div className="contact-info">
+          <h3>Get in Touch</h3>
+
+          <p>📍 Thane, Maharashtra, India</p>
+          <p>📞 +91 8830580747</p>
           <p>✉️ email@gmail.com</p>
-          <p>⏰ Monday - Saturday: 10:00 AM - 10:00 PM</p>
-          <p>⏰ Sunday Closed</p>
+          <p>⏰ Mon - Sat: 10 AM – 10 PM</p>
           <p>🌐 www.cakeshop.com</p>
         </div>
 
-        {/* RIGHT SIDE */}
-        <div className="contact-right">
-          <input type="text" placeholder="Your Full Name" />
-          <input type="email" placeholder="Your Email" />
+        {/* RIGHT */}
+        <form className="contact-form">
+          <input type="text" placeholder="Full Name" />
+          <input type="email" placeholder="Email Address" />
           <textarea placeholder="Your Message"></textarea>
-          <button>Submit</button>
-        </div>
+
+          <button type="submit">Send Message</button>
+        </form>
+
       </div>
-    </div>
+    </section>
   );
 };
 
