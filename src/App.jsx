@@ -1,5 +1,5 @@
 import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 
 import Header from "./components/Header";
 import Footer from "./components/Footer";
@@ -13,7 +13,7 @@ import BestSellers from "./components/BestSeller";
 import ContactUs from "./components/ContactUs";
 
 import EasterSpecials from "./components/EasterSpecials";
-import OnlineOrdering from "./components/OnlineOrdering";
+import Theobroma from "./components/Theobroma";
 
 function Home() {
   return (
@@ -29,16 +29,29 @@ function Home() {
   );
 }
 
-function App() {
+function Layout() {
+  const location = useLocation();
+  const hideLayout = location.pathname === "/theobroma";
+
   return (
-    <Router>
-      <Header />
+    <>
+      {!hideLayout && <Header />}
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/easter-specials" element={<EasterSpecials />} />
-        <Route path="/online-ordering" element={<OnlineOrdering />} />
+        <Route path="/theobroma" element={<Theobroma />} />
       </Routes>
-      <Footer />
+
+      {!hideLayout && <Footer />}
+    </>
+  );
+}
+
+function App() {
+  return (
+    <Router>
+      <Layout />
     </Router>
   );
 }

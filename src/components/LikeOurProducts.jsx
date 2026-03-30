@@ -14,7 +14,7 @@ export default function LikeOurProducts() {
         </p>
         <button
           className="cta-btn"
-          onClick={() => navigate("/online-ordering")}
+          onClick={() => navigate("/theobroma")} // ✅ Correct route
         >
           ORDER ONLINE
         </button>
